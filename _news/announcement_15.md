@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our new preprint, [DistP: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer](https://arxiv.org/abs/2611.27808), studies how to reuse hyperparameters tuned on smaller models when scaling up distributed training with local updates.
+New preprint on ArXiv: [DistP: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer](https://arxiv.org/abs/2611.27808)

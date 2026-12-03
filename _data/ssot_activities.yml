@@ -1,6 +1,9 @@
-metadata:
-  synced_at: '2026-10-06T08:17:12Z'
 talks:
+- title: recent progress in language models for mathematics
+  event: IOL @ Speinshart Scientific Center for AI and SuperTech
+  location: Speinshart, Germany
+  date: 2026-09
+  event_url: https://speinshart.iol.zib.de
 - title: Curvature and Complexity of Frank-Wolfe Methods
   event: 8th DOxML Conference
   location: Tokyo, Japan
@@ -15,17 +18,17 @@ talks:
   location: Berlin, Germany
   date: '2025-11-10'
   url: https://mathplus.de/events/mathinside-am-10-november-2025/
+- title: Implicit Riemannian Optimism with Applications to Min-Max Problems
+  event: ICCOPT 2025
+  location: Los Angeles, USA
+  date: 2025-07
+  event_url: https://sites.google.com/view/iccopt2025/home
 - title: Bounding geometric penalties in Riemannian optimization
   event: IOL Seminar, Zuse Institute Berlin
   location: Berlin, Germany
   date: '2025-06-18'
   url: https://iol.zib.de/seminar/
   event_url: https://iol.zib.de/seminar/
-- title: Implicit Riemannian Optimism with Applications to Min-Max Problems
-  event: ICCOPT 2025
-  location: Los Angeles, USA
-  date: '2025-06-17'
-  event_url: https://sites.google.com/view/iccopt2025/home
 - title: Implicit Riemannian Optimism with Applications to Min-Max Problems
   event: 'Foundations and Frontiers: Interdisciplinary Perspectives on Mathematical Optimization'
   location: Tokyo, Japan
